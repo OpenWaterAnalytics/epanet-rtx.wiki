@@ -1,3 +1,3 @@
 epanet-rtx Wiki
 
-see the [FAQ](FAQ)
+see the [FAQ](wiki/FAQ)
