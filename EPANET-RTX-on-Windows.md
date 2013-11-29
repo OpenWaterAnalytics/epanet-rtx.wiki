@@ -2,7 +2,8 @@ March 12, 2013
 Jinduan Chen, University of Cincinnati (jinduan.uc@gmail.com)
 
 Notice:
-* Currently only Windows 7 and Visual Studio 2012 (i.e., 11.0) toolchain is supported 
+* Currently only Windows 7 and Visual Studio 2012 (i.e., 11.0) toolchain is supported
+* Use the jc branch of the EPANET-RTX repository in order to build the Windows version 
 * Currently only 64-bit builds (both Debug and Release) are tested 
 
 Prerequisites and environment setup:
